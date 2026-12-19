@@ -1,1 +1,4 @@
-# .lycheeignore
+file://.*
+http://localhost.*
+http://127.0.0.1.*
+https://gateway.devnet.mangonetwork.io.*
